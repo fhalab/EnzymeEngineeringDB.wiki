@@ -1,5 +1,5 @@
 
-**Parent Handling**
+## **Parent Handling**
 
 • Each dataset must have a PARENT sequence identified with the `#PARENT#` tag.  
 • If no parent sequence is provided, please add a final “empty” plate e.g. if you have 1 plate, add a final row at the end with a “dummy” row. This is just to ensure we are using the correct parent sequence. The sequence hence must be provided and it is identified by the #PARENT# id. See example experiment ParLQ-a online.  
